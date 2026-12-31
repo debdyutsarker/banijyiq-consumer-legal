@@ -19,3 +19,5 @@ footer { margin-top: 48px; border-top: 1px solid var(--line); padding-top: 16px;
 .maker { height: 18px; width: auto; }
 .maker .n { fill: #0B1F4D; }
 @media (prefers-color-scheme: dark) { .maker .n { fill: #FFFFFF; } }
+.powered { white-space: nowrap; }
+.powered img { vertical-align: -4px; }
